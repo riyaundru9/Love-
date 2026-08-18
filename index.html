@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Saketh 🎂❤️</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+min-height:100vh;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#fff0f7,#ffd7e7,#fff8fb);
+color:#63263f;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+overflow:hidden;
+}
+
+.card{
+width:100%;
+max-width:430px;
+background:rgba(255,255,255,.96);
+border-radius:30px;
+padding:28px 20px;
+text-align:center;
+box-shadow:0 18px 50px rgba(100,38,63,.18);
+animation:enter 1s ease;
+position:relative;
+overflow:hidden;
+}
+
+.card:before{
+content:"";
+position:absolute;
+width:180px;
+height:180px;
+border-radius:50%;
+background:#ffd1e1;
+filter:blur(45px);
+top:-90px;
+right:-70px;
+opacity:.7;
+}
+
+h1{
+font-size:25px;
+margin:0 0 8px;
+position:relative;
+}
+
+.subtitle{
+font-size:15px;
+opacity:.7;
+line-height:1.5;
+position:relative;
+}
+
+.cakeArea{
+height:270px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.cake{
+position:relative;
+width:220px;
+height:170px;
+margin-top:45px;
+}
+
+.layer{
+position:absolute;
+left:10px;
+width:200px;
+height:65px;
+background:#ff9fbd;
+border-radius:12px 12px 25px 25px;
+box-shadow:0 6px 0 #df7297;
+}
+
+.layer.bottom{
+top:85px;
+background:#ffadc7;
+}
+
+.layer.middle{
+top:48px;
+width:185px;
+left:17px;
+background:#ffb9d0;
+z-index:2;
+}
+
+.top{
+position:absolute;
+top:28px;
+left:10px;
+width:200px;
+height:55px;
+background:#fff0f6;
+border-radius:50%;
+z-index:4;
+box-shadow:0 4px 0 #ffc4d8;
+}
+
+.cherry{
+position:absolute;
+font-size:22px;
+top:35px;
+z-index:6;
+}
+
+.cherry.one{left:50px}
+.cherry.two{left:99px}
+.cherry.three{left:148px}
+
+.candle{
+position:absolute;
+top:-18px;
+width:15px;
+height:55px;
+background:repeating-linear-gradient(
+45deg,
+#fff,
+#fff 7px,
+#ff9fbd 7px,
+#ff9fbd 13px
+);
+border-radius:5px;
+z-index:10;
+}
+
+.candle.one{left:57px}
+.candle.two{left:102px}
+.candle.three{left:147px}
+
+.flame{
+position:absolute;
+width:13px;
+height:21px;
+left:1px;
+top:-25px;
+background:#ffae00;
+border-radius:50% 50% 45% 45%;
+box-shadow:
+0 0 8px #ffae00,
+0 0 18px #ffd25c;
+animation:flicker .35s infinite alternate;
+}
+
+.flame:after{
+content:"";
+position:absolute;
+width:6px;
+height:10px;
+left:3.5px;
+top:7px;
+background:#fff2a6;
+border-radius:50%;
+}
+
+.flame.off{
+display:none;
+}
+
+.instruction{
+font-size:20px;
+font-weight:bold;
+margin-top:5px;
+position:relative;
+}
+
+button{
+border:0;
+border-radius:30px;
+padding:14px 25px;
+background:#e95783;
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+margin-top:18px;
+box-shadow:0 8px 22px rgba(233,87,131,.3);
+transition:.2s;
+position:relative;
+}
+
+button:active{
+transform:scale(.93);
+}
+
+.result{
+display:none;
+animation:pop .9s ease;
+position:relative;
+}
+
+.result.show{
+display:block;
+}
+
+.hbd{
+font-size:28px;
+font-weight:bold;
+line-height:1.25;
+}
+
+.love{
+font-size:24px;
+font-weight:bold;
+margin-top:14px;
+}
+
+.quote{
+margin-top:22px;
+padding:18px;
+border-radius:22px;
+background:#fff0f6;
+font-size:17px;
+line-height:1.6;
+}
+
+.signature{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+.particle{
+position:fixed;
+pointer-events:none;
+z-index:100;
+font-size:24px;
+animation:rise 3s linear forwards;
+}
+
+.confetti{
+position:fixed;
+pointer-events:none;
+z-index:100;
+font-size:23px;
+animation:drop 3s linear forwards;
+}
+
+.spark{
+position:fixed;
+pointer-events:none;
+z-index:100;
+font-size:20px;
+animation:sparkle 1.7s ease forwards;
+}
+
+@keyframes enter{
+from{
+opacity:0;
+transform:translateY(35px) scale(.95);
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+}
+
+@keyframes pop{
+0%{
+opacity:0;
+transform:scale(.7);
+}
+70%{
+transform:scale(1.07);
+}
+100%{
+opacity:1;
+transform:scale(1);
+}
+}
+
+@keyframes flicker{
+from{
+transform:scale(.9) rotate(-4deg);
+}
+to{
+transform:scale(1.12) rotate(4deg);
+}
+}
+
+@keyframes rise{
+from{
+opacity:1;
+transform:translateY(0) scale(.7) rotate(0);
+}
+to{
+opacity:0;
+transform:translateY(-350px) scale(1.4) rotate(25deg);
+}
+}
+
+@keyframes drop{
+from{
+opacity:1;
+transform:translateY(-40px) rotate(0);
+}
+to{
+opacity:0;
+transform:translateY(650px) rotate(360deg);
+}
+}
+
+@keyframes sparkle{
+from{
+opacity:1;
+transform:scale(.4);
+}
+to{
+opacity:0;
+transform:scale(1.8) translateY(-80px);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Okayyy… one last thinggg 🎂🤭❤️</h1>
+
+<div class="subtitle">
+Because one birthday surprise clearly wasn't enoughhh 😭🫶🏻
+</div>
+
+<div class="cakeArea">
+
+<div class="cake">
+
+<div class="candle one">
+<div class="flame"></div>
+</div>
+
+<div class="candle two">
+<div class="flame"></div>
+</div>
+
+<div class="candle three">
+<div class="flame"></div>
+</div>
+
+<div class="top"></div>
+
+<div class="cherry one">🍒</div>
+<div class="cherry two">🍒</div>
+<div class="cherry three">🍒</div>
+
+<div class="layer middle"></div>
+<div class="layer bottom"></div>
+
+</div>
+
+</div>
+
+<div id="before">
+
+<div class="instruction">
+Make a wishhh, Sakethhh 🤭✨
+</div>
+
+<button onclick="blowCandles()">
+💨 Blow the candles
+</button>
+
+</div>
+
+<div class="result" id="result">
+
+<div class="hbd">
+HAPPY BIRTHDAYYY<br>
+SAKETHHH 🎂🥳❤️
+</div>
+
+<div class="love">
+I LOVE YOUUU 🥹🫶🏻❤️
+</div>
+
+<div class="quote">
+Another year older… 🎂✨
+<br><br>
+but don't worry…
+<b>your brain is still the same age. 😭😂💀</b>
+<br><br>
+Stay chaotic, keep smiling,
+and pleaseee don't become normal. 🤭❤️
+</div>
+
+<div class="signature">
+— Maggie 🫶🏻❤️
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function blowCandles(){
+
+var flames=document.querySelectorAll(".flame");
+
+for(var i=0;i<flames.length;i++){
+flames[i].classList.add("off");
+}
+
+document.getElementById("before").style.display="none";
+
+setTimeout(function(){
+
+document.getElementById("result").classList.add("show");
+
+launchHearts();
+launchConfetti();
+launchSparkles();
+
+},700);
+
+}
+
+function launchHearts(){
+
+var items=[
+"❤️","💗","🥹","🫶🏻","💎","🤭","😚","💕"
+];
+
+for(var i=0;i<40;i++){
+
+setTimeout(function(){
+
+var p=document.createElement("div");
+
+p.className="particle";
+
+p.innerHTML=
+items[Math.floor(Math.random()*items.length)];
+
+p.style.left=
+(2+Math.random()*96)+"vw";
+
+p.style.top=
+(55+Math.random()*35)+"vh";
+
+document.body.appendChild(p);
+
+setTimeout(function(){
+p.remove();
+},3000);
+
+},i*45);
+
+}
+
+}
+
+function launchConfetti(){
+
+var items=[
+"🎉","🎊","✨","⭐","🎈","💗"
+];
+
+for(var i=0;i<45;i++){
+
+setTimeout(function(){
+
+var c=document.createElement("div");
+
+c.className="confetti";
+
+c.innerHTML=
+items[Math.floor(Math.random()*items.length)];
+
+c.style.left=
+Math.random()*100+"vw";
+
+c.style.top="-30px";
+
+document.body.appendChild(c);
+
+setTimeout(function(){
+c.remove();
+},3000);
+
+},i*40);
+
+}
+
+}
+
+function launchSparkles(){
+
+var items=[
+"✨","💫","⭐","✦","♡"
+];
+
+for(var i=0;i<30;i++){
+
+setTimeout(function(){
+
+var s=document.createElement("div");
+
+s.className="spark";
+
+s.innerHTML=
+items[Math.floor(Math.random()*items.length)];
+
+s.style.left=
+(5+Math.random()*90)+"vw";
+
+s.style.top=
+(25+Math.random()*60)+"vh";
+
+document.body.appendChild(s);
+
+setTimeout(function(){
+s.remove();
+},1800);
+
+},i*60);
+
+}
+
+}
+
+</script>
+
+</body>
+  </html>
